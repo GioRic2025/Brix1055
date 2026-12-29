@@ -1,8 +1,0 @@
-{
-    "name": "Brix1055",
-    "description": "Brix1055",
-    "manifestVersion": 1,
-    "pluginLists": [
-        "https://raw.githubusercontent.com/GioRic2025/Brix1055/builds/plugins.json"
-    ]
-}
