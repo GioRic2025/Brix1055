@@ -11,7 +11,7 @@ import it.dogior.hadEnough.VixSrcExtractor
 import org.jsoup.nodes.Document
 
 class GuardaSerie : MainAPI() {
-    override var mainUrl = "https://guarda-serie.ovh"
+    override var mainUrl = "https://guardoseries.autos"
     override var name = "GuardaSerie"
     override val supportedTypes = setOf(TvType.TvSeries)
     override var lang = "it"
